@@ -27,3 +27,10 @@ Project/Code/WoE.ipynb
 Project/Data/train_features_imputed.csv
 Project/Data/oot1_features_imputed.csv
 Project/Data/oot2_features_imputed.csv
+Project/Data/raw_data_imputer.csv
+Project/Model_scores/scores_oot1_gam.csv
+Project/Model_scores/scores_oot1_xgb.csv
+Project/Model_scores/scores_oot2_gam.csv
+Project/Model_scores/scores_oot2_xgb.csv
+Project/Model_scores/scores_train_gam.csv
+Project/Model_scores/scores_train_xgb.csv
