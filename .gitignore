@@ -34,3 +34,9 @@ Project/Model_scores/scores_oot2_gam.csv
 Project/Model_scores/scores_oot2_xgb.csv
 Project/Model_scores/scores_train_gam.csv
 Project/Model_scores/scores_train_xgb.csv
+Project/Model_scores/scores_train_logit_baseline.csv
+Project/Model_scores/scores_oot1_logit_baseline.csv
+Project/Model_scores/scores_oot2_logit_baseline.csv
+Project/Model_scores/scores_train_xgb_non_imputed.csv
+Project/Model_scores/scores_oot1_xgb_non_imputed.csv
+Project/Model_scores/scores_oot2_xgb_non_imputed.csv
